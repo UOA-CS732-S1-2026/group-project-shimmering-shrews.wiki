@@ -1,6 +1,6 @@
 ## CityQuest Wiki
 
-- [[Project Summary]]
+- [[Home]]
 
 - [[Meeting Minutes]]
 
