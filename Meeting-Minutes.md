@@ -64,16 +64,7 @@ Discussed progress on the sprint. Goal for next sprint: complete the basic app f
 
 ## Sprint Planning Meeting 4 — 27/04/2026
 
-**Attendees:** Not recorded
-
-### Discussion
-No minutes recorded for this meeting.
-
----
-
-## Sprint Planning Meeting 5 — 06/05/2026
-
-**Attendees:** Romili, Hafsa, Michael, Aditya, Alex
+**Attendees:** Everyone
 
 ### Discussion
 - Discussed user challenge assignment within user radius and reassignment when user moves
@@ -96,6 +87,21 @@ No minutes recorded for this meeting.
 | Assign random usernames on signup | Aditya | Random exploration-themed usernames generated when user signs up |
 | Show route to challenge location | Alex | - |
 | Add accept button for challenges with route display | Hafsa | - |
+
+---
+
+## Sprint Planning Meeting 5 — 06/05/2026
+
+**Attendees:** Romili, Hafsa, Michael, Aditya, Alex
+
+### Discussion
+- Reviewed progress from previous sprint
+- Discussed remaining tasks before submission
+
+### Tasks
+
+| Task | Assigned | Definition of Done |
+|------|----------|--------------------|
 | Add badges to seed data | Romili | - |
 | UI overhaul and animations | Michael | - |
 | Deploy frontend (Vercel) | Eric | - |
