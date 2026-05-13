@@ -38,13 +38,14 @@ We used Agile Scrum because the project involved uncertain technical areas inclu
 
 **Meeting Minutes**: Documented and posted to shared drive
 
-### Daily Scrum (Asynchronous)
-**Platform**: Dedicated Discord #standup channel  
+### Daily Scrum (Asynchronous)  
+For the scope of our project, daily check-ins were not needed. Async standup worked best because they are quick and accommodate different schedules.  
+**Platform**: Discord 
 **Format**: Each team member can posts:
 - What I completed
 - What I'm working on
-- Any blockers or challenges
-For the scope of our project, daily check-ins were not needed. Async standup worked best because they are quick and accommodate different schedules.
+- Any blockers or challenges  
+
 
 
 ### Sprint Review
@@ -57,4 +58,40 @@ For the scope of our project, daily check-ins were not needed. Async standup wor
 
 ## GitHub Project Board Workflow
 
-**Board Structure**:
+**Board Structure**:  
+Product Backlog → Sprint Backlog → In Progress → In Review → Done  
+
+### Column Definitions
+
+1. **Product Backlog**
+   - All user stories/tasks not yet scheduled
+   - Ready for sprint planning discussion
+
+2. **Sprint Backlog**
+   - User stories and tasks committed for current sprint
+   - Tasks created and assigned during sprint planning
+   - Sprint goal clearly defined
+
+3. **In Progress**
+   - Tasks actively being worked on
+   - Assignee indicated on ticket
+   - Moved here when work begins
+
+4. **In Review**
+   - Pull request created and ready for review
+   - Requires at least 1 approval before merge
+
+5. **Done**
+   - Merged to main branch
+   - Meets Definition of Done criteria
+
+### Task Tracking Practices
+
+**Issue Naming Convention**:  
+[US-##] User Story Title - Specific Task
+Example: `[US-12] Check-In at Challenge Location - Backend API Endpoint`
+
+**Branch Naming Convention**:
+feature/US-##-short-description
+fix/US-##-bug-description
+Example: `feature/US-12-check-in-endpoint`
