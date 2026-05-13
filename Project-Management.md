@@ -95,3 +95,20 @@ Example: `[US-12] Check-In at Challenge Location - Backend API Endpoint`
 feature/US-##-short-description  
 fix/US-##-bug-description  
 Example: `feature/US-12-check-in-endpoint`  
+
+## Risk Management and Coordination
+
+| Risk | Mitigation |
+|---|---|
+| Missed meetings | Team members notify Discord early; absent members provide updates asynchronously or join online |
+| Uneven availability | Work can be reassigned if a member is blocked or absent for a sustained period |
+| Technical unfamiliarity | Members ask for help in Discord and pair on unfamiliar tasks where needed |
+| Merge conflicts | Feature branches, pull requests, and code reviews are used before merging |
+| Integration failures | CI checks were introduced for testing |
+| Scope creep | MoSCoW prioritisation keeps focus on must-have and should-have MVP features |
+
+## Agile Reflection
+
+Using Scrum made it much easier for the team to stay organised and share the workload. Each sprint moved us forward in a clear, structured way, starting with early design and scaffolding, then progressing through authentication, challenge views, map integration, GPS check‑ins, gamification features, testing, deployment, and finally documentation. GitHub Projects helped everyone see who was responsible for what, while our Discord check‑ins and weekly meetings gave us space to raise blockers, adjust priorities, and keep momentum going.
+
+
