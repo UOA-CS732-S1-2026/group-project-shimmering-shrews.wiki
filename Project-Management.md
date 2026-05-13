@@ -5,7 +5,7 @@ We used Agile Scrum because the project involved uncertain technical areas inclu
 ## Scrum Artifacts
 
 ### 1. Product Backlog
-- Maintained as [GitHub Issues](https://github.com/UOA-CS732-S1-2026/projects/6)
+- Maintained as [GitHub Issues](https://github.com/UOA-CS732-S1-2026/group-project-shimmering-shrews/issues)
 - Continuously refined during sprint planning meetings
 
 ### 2. Sprint Backlog
