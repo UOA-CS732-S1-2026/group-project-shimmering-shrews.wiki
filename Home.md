@@ -1,8 +1,13 @@
-# CityQuest — Project Summary
+# CityQuest - Home Page
 
 ## Overview
 Welcome to the official wiki for the **CityQuest** project (COMPSCI 732)    
-CityQuest is a location-based mobile-first web app that encourages users to explore their city by completing daily challenges near their location. Users earn XP, level up, collect badges, and compete on a leaderboard.
+CityQuest is a location-based mobile-first web app that encourages users to explore their city by completing daily challenges near their location. 
+Users:
+- Discover nearby locations
+- Complete challenges physically
+- Earn XP, badges, and streaks
+- Compete on a leaderboard
 
 ## Tech Stack
 - **Frontend:** React, TypeScript, Vite, Leaflet, React Router
