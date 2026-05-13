@@ -24,7 +24,7 @@ We used Agile Scrum because the project involved uncertain technical areas inclu
 ### Sprint Planning (Weekly)
 **Location**: Computer Science Building (in-person)  
 **Duration**: 1.5 hours  
-**Meeting Coordination**: https://timeful.app/
+**Meeting Coordination**: https://timeful.app/  
 **Structure**:
 - **First Half (30-45 min)**: Sprint Review & Retrospective
   - Demo completed features
