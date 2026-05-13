@@ -2,7 +2,7 @@
 
 - [[Home]]
 
--[[Project Management]]
+- [[Project Management]]
 
 - [[Meeting Minutes]]
 
