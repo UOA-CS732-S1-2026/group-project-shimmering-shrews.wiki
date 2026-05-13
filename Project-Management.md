@@ -91,7 +91,7 @@ Product Backlog → Sprint Backlog → In Progress → In Review → Done
 [US-##] User Story Title - Specific Task
 Example: `[US-12] Check-In at Challenge Location - Backend API Endpoint`
 
-**Branch Naming Convention**:
-feature/US-##-short-description
-fix/US-##-bug-description
-Example: `feature/US-12-check-in-endpoint`
+**Branch Naming Convention**:  
+feature/US-##-short-description  
+fix/US-##-bug-description  
+Example: `feature/US-12-check-in-endpoint`  
